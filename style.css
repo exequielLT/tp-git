@@ -1,0 +1,27 @@
+/* Estilos institucionales de la clínica */
+:root {
+    --color-primario: #004a99; /* Azul Médico */
+    --color-acento: #e1f5fe;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f4f7f6;
+}
+
+.banner-clinica {
+    background-color: var(--color-primario); /* CAMBIAR ESTE COLOR EN LA RAMA FEATURE */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+form {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}

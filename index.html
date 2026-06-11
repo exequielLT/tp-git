@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clínica Salud - Gestión de Turnos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="banner-clinica">
+        <h1>🏥 Sistema de Gestión - Clínica Salud</h1>
+    </header>
+    <main>
+        <section id="form-turno">
+            <h2>Reserva de Turnos</h2>
+            <form id="appointmentForm">
+                <input type="text" id="paciente" placeholder="Nombre completo del paciente" required>
+                <select id="medico">
+                    <option value="">Seleccione Médico...</option>
+                    <option value="1">Dr. Arrieta (Pediatría)</option>
+                    <option value="2">Dra. Sosa (Cardiología)</option>
+                </select>
+                <input type="datetime-local" id="fecha" required>
+                <button type="submit">Confirmar Turno</button>
+            </form>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
